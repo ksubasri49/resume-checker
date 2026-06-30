@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1>ATS Score : {{ score }}/100</h1>
+
+<h2>Missing Skills</h2>
+
+<ul>
+    {% for skill in missing %}
+        <li>{{ skill }}</li>
+    {% endfor %}
+</ul>
+
+<h2>Suggestions</h2>
+
+<ul>
+    {% for s in suggestions %}
+        <li>{{ s }}</li>
+    {% endfor %}
+</ul>
+
+{% endblock %}
